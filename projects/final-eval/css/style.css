@@ -1,0 +1,302 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #101827;
+    font-family: 'Poppins', sans-serif;
+    color: white;
+    padding: 40px 20px;
+}
+
+.event-container {
+    max-width: 900px;
+    width: 100%;
+    margin: 0 auto;
+    background-color: #ffffff;
+    color: #172033;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.4);
+    text-align: center;
+}
+
+.hero {
+    background: linear-gradient(135deg, #172033, #253a5a);
+    color: white;
+    padding: 65px 25px 45px;
+}
+
+.eyebrow {
+    color: #f5bd45;
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: 5px;
+    margin-bottom: 18px;
+}
+
+.hero h1 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 42px;
+    font-weight: 400;
+    letter-spacing: 2px;
+    margin-bottom: 5px;
+}
+
+.hero h2 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 76px;
+    color: #f5bd45;
+    line-height: 1;
+    letter-spacing: 3px;
+}
+
+.hero h3 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 43px;
+    letter-spacing: 3px;
+    margin-top: 10px;
+}
+
+.date {
+    display: inline-block;
+    background-color: #d83b43;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 30px;
+    margin-top: 25px;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.football-banner {
+    background:
+        linear-gradient(rgba(10, 20, 35, 0.45),
+            rgba(10, 20, 35, 0.75)),
+        url("https://images.unsplash.com/photo-1566577739112-5180d4bf9390?auto=format&fit=crop&w=1200&q=80");
+
+    background-size: cover;
+    background-position: center;
+    min-height: 230px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    color: white;
+}
+
+.banner-overlay p {
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 4px;
+}
+
+.banner-overlay span {
+    display: block;
+    font-size: 45px;
+    margin: 10px 0;
+}
+
+.banner-overlay h2 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 65px;
+    letter-spacing: 5px;
+    color: #f5bd45;
+}
+
+.matchup {
+    padding: 45px 30px;
+    background-color: #f3f5f8;
+}
+
+.matchup>h2 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 36px;
+    letter-spacing: 3px;
+    margin-bottom: 30px;
+    color: #172033;
+}
+
+.teams {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+}
+
+.team {
+    width: 40%;
+    padding: 30px 15px;
+    border-radius: 10px;
+    color: white;
+}
+
+.team-red {
+    background: linear-gradient(135deg, #a91f32, #e34b50);
+}
+
+.team-gold {
+    background: linear-gradient(135deg, #a77b17, #e8b942);
+}
+
+.team-logo {
+    font-size: 55px;
+    margin-bottom: 12px;
+}
+
+.football-icon {
+    font-size: 2rem;
+}
+
+.team h3 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 29px;
+    letter-spacing: 1px;
+}
+
+.team p {
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin-top: 8px;
+    font-weight: 600;
+}
+
+.versus {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 35px;
+    color: #101827;
+}
+
+.party-info {
+    padding: 55px 35px;
+    background-color: white;
+}
+
+.party-info h2 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 39px;
+    color: #172033;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+}
+
+.party-info>p {
+    font-size: 16px;
+    color: #606b7b;
+    line-height: 1.8;
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+.location {
+    background-color: #f3f5f8;
+    border-left: 5px solid #d83b43;
+    padding: 25px;
+    margin: 35px auto 0;
+    max-width: 600px;
+    border-radius: 5px;
+}
+
+.location-icon {
+    font-size: 30px;
+}
+
+.location h3 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 27px;
+    color: #d83b43;
+    letter-spacing: 2px;
+    margin: 8px 0;
+}
+
+.location p {
+    color: #465165;
+    font-size: 15px;
+}
+
+.rsvp {
+    background: linear-gradient(135deg, #172033, #253a5a);
+    padding: 55px 25px;
+    color: white;
+}
+
+.rsvp h2 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 48px;
+    color: #f5bd45;
+    letter-spacing: 3px;
+}
+
+.rsvp p {
+    font-size: 15px;
+    margin: 10px 0 30px;
+    color: #e1e5eb;
+}
+
+.rsvp-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.rsvp-buttons a {
+    display: inline-block;
+    text-decoration: none;
+    padding: 15px 30px;
+    border-radius: 5px;
+    font-size: 15px;
+    font-weight: 700;
+    transition: all 0.3s ease;
+}
+
+.yes-button {
+    background-color: #d83b43;
+    color: white;
+    border: 2px solid #d83b43;
+}
+
+.yes-button:hover {
+    background-color: #b52530;
+    border-color: #b52530;
+    transform: translateY(-3px);
+}
+
+.no-button {
+    background-color: transparent;
+    color: white;
+    border: 2px solid white;
+}
+
+.no-button:hover {
+    background-color: white;
+    color: #172033;
+    transform: translateY(-3px);
+}
+
+footer {
+    background-color: #101827;
+    color: white;
+    padding: 35px 20px;
+}
+
+footer h2 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 28px;
+    letter-spacing: 2px;
+    color: #f5bd45;
+    margin-bottom: 12px;
+}
+
+footer p {
+    font-size: 15px;
+}
+
+.copyright {
+    font-size: 11px;
+    color: #aab2bf;
+    margin-top: 15px;
+}
